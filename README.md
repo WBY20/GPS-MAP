@@ -1,4 +1,4 @@
 # GPS-MAP
 
-An algorithm for pearsonalized syndrome/phenotype-molecule prediction
+A transfer learning-based mutual-attention algorithm for pearsonalized syndrome/phenotype-molecule prediction
 ![GA](GA.png)
